@@ -1,5 +1,6 @@
 import sys
 
+
 def display_args() -> None:
     print("=== Command Quest ===")
 
@@ -15,6 +16,7 @@ def display_args() -> None:
             print(f"Argument {i}: {sys.argv[i]}")
 
     print(f"Total arguments: {len(sys.argv)}")
+
 
 if __name__ == "__main__":
     display_args()

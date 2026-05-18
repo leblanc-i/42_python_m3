@@ -5,7 +5,9 @@ def get_player_pos() -> tuple[float, float, float]:
 
     while True:
 
-        coord_str: str = input("Enter new coordinates as floats in format 'x,y,z': ")
+        coord_str: str = input(
+            "Enter new coordinates as floats in format 'x,y,z': "
+        )
         coords: list = coord_str.replace(" ", "").split(",")
 
         if len(coords) != 3:
@@ -39,7 +41,7 @@ def distance_between(pos1: tuple[float, float, float],
 
     x1, y1, z1 = pos1
     x2, y2, z2 = pos2
-    return math.sqrt((x2 - x1)**2 +(y2 - y1)**2 + (z2 - z1)**2)
+    return math.sqrt((x2 - x1)**2 + (y2 - y1)**2 + (z2 - z1)**2)
 
 
 def display_coordinates() -> None:
